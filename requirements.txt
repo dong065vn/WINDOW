@@ -1,0 +1,12 @@
+# Windows Performance Optimizer Pro - Dependencies
+# Chỉ cần 1 thư viện duy nhất!
+
+psutil>=5.9.0
+pyinstaller>=5.0
+
+# Thư viện built-in (không cần cài):
+# - tkinter (GUI framework)
+# - subprocess (command execution)
+# - threading (async operations)
+# - json (data handling)
+# - datetime (timestamps)
